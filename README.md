@@ -1,4 +1,4 @@
 # learninggithub
-hello welcome
-<br>
-github
+hello welcomes
+
+i am learning git and github
